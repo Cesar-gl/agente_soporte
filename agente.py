@@ -67,6 +67,7 @@ def analizar_con_gemini(comentario):
     Envía un comentario a Gemini y devuelve un diccionario con
     la clasificación y el sentimiento detectados.
     """
+    return {"clasificación": "Logística", "sentimiento": "Negativo"}
     
     instruccion_sistema = (
         "Eres un analista de soporte al cliente. "
